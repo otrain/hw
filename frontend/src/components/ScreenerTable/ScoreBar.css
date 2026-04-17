@@ -1,0 +1,31 @@
+.score-bar-wrap {
+  position: relative;
+  width: 70px;
+  height: 18px;
+  background: #1e2330;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.score-bar-fill {
+  position: absolute;
+  inset: 0;
+  border-radius: 3px;
+  transition: width 0.3s ease;
+}
+
+.score-bar--green { background: #1a5c35; }
+.score-bar--yellow { background: #5c4a10; }
+.score-bar--red { background: #5c1a1a; }
+
+.score-bar-label {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+  color: #e0e6f0;
+  font-variant-numeric: tabular-nums;
+}

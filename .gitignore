@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.pnpm-store/
+
+# Build artifacts
+multitasking-0.0.12/
+multitasking-0.0.12.tar.gz
+
+# Misc
+.DS_Store
+*.log

@@ -1,0 +1,9 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.0
+yfinance==0.2.43
+py-vollib==1.0.1
+scipy==1.13.1
+numpy==1.26.4
+pandas==2.2.2
+pydantic==2.7.0
+python-dateutil==2.9.0

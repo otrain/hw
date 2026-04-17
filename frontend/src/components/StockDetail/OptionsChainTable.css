@@ -1,0 +1,61 @@
+.chain-table-wrap {
+  overflow-x: auto;
+  overflow-y: auto;
+  max-height: calc(100vh - 240px);
+}
+
+.chain-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.chain-table thead {
+  position: sticky;
+  top: 0;
+  background: #0f1117;
+  z-index: 5;
+}
+
+.chain-table th {
+  padding: 8px 10px;
+  text-align: right;
+  color: #7b8399;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-bottom: 1px solid #2a2f42;
+}
+
+.chain-table th:first-child { text-align: left; }
+
+.chain-row td {
+  padding: 7px 10px;
+  text-align: right;
+  color: #c8cdd8;
+  border-bottom: 1px solid #181d29;
+  white-space: nowrap;
+}
+
+.chain-row td:first-child { text-align: left; }
+
+.chain-row:hover { background: #1a2035; }
+
+.chain-row--range {
+  background: rgba(30, 50, 90, 0.35);
+}
+
+.chain-row--target {
+  outline: 2px solid #c9952a;
+  outline-offset: -2px;
+  background: rgba(100, 70, 10, 0.3) !important;
+}
+
+.chain-row--itm {
+  opacity: 0.5;
+}
+
+.chain-strike { font-weight: 700; color: #c8cdd8; }
+.chain-mid { color: #7dd3a0; font-weight: 600; }
