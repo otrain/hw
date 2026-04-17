@@ -1,0 +1,21 @@
+.expiry-selector {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.expiry-selector label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #9ca3af;
+}
+
+.expiry-selector select {
+  padding: 4px 8px;
+  background: #1e2330;
+  border: 1px solid #3a4055;
+  border-radius: 4px;
+  color: #e0e6f0;
+  font-size: 12px;
+  cursor: pointer;
+}

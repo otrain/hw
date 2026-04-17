@@ -1,0 +1,45 @@
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 12px 20px;
+  background: #141824;
+  border-bottom: 1px solid #2a2f42;
+  align-items: center;
+}
+
+.filter-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.filter-group label {
+  white-space: nowrap;
+  font-weight: 600;
+  color: #c8cdd8;
+}
+
+.filter-group input[type="range"] {
+  width: 100px;
+  accent-color: #4f8ef7;
+}
+
+.filter-group input[type="number"] {
+  width: 80px;
+  padding: 3px 6px;
+  background: #1e2330;
+  border: 1px solid #3a4055;
+  border-radius: 4px;
+  color: #e0e6f0;
+  font-size: 12px;
+}
+
+.filter-group span {
+  min-width: 28px;
+  text-align: right;
+  color: #e0e6f0;
+  font-variant-numeric: tabular-nums;
+}

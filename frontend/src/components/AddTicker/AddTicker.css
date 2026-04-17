@@ -1,0 +1,45 @@
+.add-ticker {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.add-ticker-input-row {
+  display: flex;
+  gap: 6px;
+}
+
+.add-ticker input {
+  width: 110px;
+  padding: 5px 8px;
+  background: #1e2330;
+  border: 1px solid #3a4055;
+  border-radius: 4px;
+  color: #e0e6f0;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.add-ticker input:focus {
+  outline: none;
+  border-color: #4f8ef7;
+}
+
+.add-ticker button {
+  padding: 5px 12px;
+  background: #1e3a6e;
+  border: 1px solid #2a5090;
+  border-radius: 4px;
+  color: #a0c4ff;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.add-ticker button:hover:not(:disabled) { background: #254880; }
+.add-ticker button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.add-ticker-error {
+  font-size: 11px;
+  color: #f87171;
+}

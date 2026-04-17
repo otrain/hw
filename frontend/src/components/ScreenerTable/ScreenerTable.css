@@ -1,0 +1,74 @@
+.screener-table-wrap {
+  overflow-x: auto;
+  flex: 1;
+}
+
+.screener-errors {
+  padding: 8px 16px;
+  background: #2d1f1f;
+  color: #f87171;
+  font-size: 11px;
+  border-bottom: 1px solid #7f3f3f;
+}
+
+.screener-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.screener-table thead {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #0f1117;
+}
+
+.screener-row {
+  cursor: pointer;
+  border-bottom: 1px solid #1e2330;
+  transition: background 0.1s;
+}
+
+.screener-row:nth-child(even) { background: #0d1016; }
+.screener-row:hover { background: #1a2035; }
+
+.screener-cell {
+  padding: 9px 8px;
+  text-align: right;
+  color: #c8cdd8;
+  white-space: nowrap;
+}
+
+.screener-cell:first-child {
+  padding-left: 16px;
+  text-align: left;
+}
+
+.cell-ticker {
+  text-align: left;
+  padding-left: 12px;
+}
+
+.ticker-sym {
+  font-weight: 700;
+  color: #4f8ef7;
+  font-size: 13px;
+}
+
+.ticker-name {
+  font-size: 10px;
+  color: #6b7280;
+  max-width: 130px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.screener-empty {
+  padding: 40px;
+  text-align: center;
+  color: #6b7280;
+  font-size: 14px;
+}
